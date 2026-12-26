@@ -1,4 +1,4 @@
-# RayLib 3D AnimSystem
+# RayLib 3D AnimSystem (Compatible with raylib 5.x only)
 `Skeleton` and `Pose` based 3D Animation System for RayLib
 
 # Features
